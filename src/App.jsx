@@ -1,29 +1,32 @@
+import { useEffect } from 'react'
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
-
-// Shared components
-import Navbar from './components/Navbar'
+import Header from './components/Header'
 import Footer from './components/Footer'
-
-// Pages we need to switch between
 import Home from './pages/Home'
 import Projects from './pages/Projects'
 import Resume from './pages/Resume'
 import Contact from './pages/Contact'
 
-function AnimatedRoutes() {
-  const location = useLocation()
-  return (
-    <div className="page-transition" key={location.pathname}>
-      <Routes location={location}>
-        <Route path="/" element={<Home/>}/>
-        <Route path="/projects" element={<Projects/>}/>
-        <Route path="/resume" element={<Resume/>}/>
-        <Route path="/contact" element={<Contact/>}/>
+function Site() {
+  const { pathname, search } = useLocation()
 
-        <Route path="*" element={
-            window.location.search.includes('?p=/') ? null : <Navigate to="/" replace />
-        }/>
-      </Routes>
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
+
+  return (
+    <div className="site">
+      <Header />
+      <main>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/resume" element={<Resume />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="*" element={search.includes('?p=/') ? null : <Navigate to="/" replace />} />
+        </Routes>
+      </main>
+      <Footer />
     </div>
   )
 }
@@ -31,18 +34,9 @@ function AnimatedRoutes() {
 function App() {
   return (
     <BrowserRouter>
-      <div style={{minHeight: "100vh", display: "flex", flexDirection: "column"}}>
-        <Navbar/>
-
-        <main style={{flexGrow: 1}}>
-          <AnimatedRoutes />
-        </main>
-
-        <Footer/>
-      </div>
+      <Site />
     </BrowserRouter>
   )
 }
 
 export default App
-

@@ -1,10 +1,5 @@
-import '../styles/navbar.css';
 function Footer() {
-  return (
-    <div class="footer">
-      © Elias Thomas 2026
-    </div>
-  )
+  return <footer className="footer"><div className="wrap">© Elias Thomas 2026</div></footer>;
 }
 
-export default Footer
+export default Footer;
