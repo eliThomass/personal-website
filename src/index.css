@@ -11,7 +11,7 @@ img, svg { display: block; max-width: 100%; }
 .site { overflow-x: clip; min-height: 100vh; display: flex; flex-direction: column; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 var(--body); }
 .site main { flex: 1; }
 .site :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-.wrap { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: max(4vw, 16px); }
+.wrap { width: 100%; max-width: 1400px; margin-inline: auto; padding-inline: clamp(16px, 3vw, 48px); }
 .page { padding-block: clamp(32px, 5vw, 64px) 80px; }
 .site h1, .site h2, .site h3 { font-family: var(--display); line-height: 1.1; text-wrap: balance; }
 .site .page > h1 { font-size: clamp(2.1rem, 4.5vw, 3.25rem); margin-bottom: 36px; }
