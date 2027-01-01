@@ -6,6 +6,7 @@ import AQ from '../assets/airquality.png';
 import AV from '../assets/algovisu.png';
 import SP from '../assets/steampicker.png'
 import CC from '../assets/checkers_checker.png';
+import SC from '../assets/signalcapture.svg';
 import { useEffect, useRef } from 'react';
 function Projects() {
   const cardsRef = useRef(null);
@@ -43,6 +44,22 @@ function Projects() {
 
   return (
     <div class='cards' ref={cardsRef}>
+      <div class='projbody'>
+          <div class='projectcard'>
+            <div class='projheader'>
+              <span style={{fontSize: "30px", fontStyle: "bold", marginBottom: "5px"}}>Distributed Signal Capture for Multi-Node Analysis</span> 
+              <p>C++, ESP32, FastAPI, PostgreSQL, Angular, Wi-Fi/BLE</p>
+              <p>Sponsored by Raytheon Applied Signal Technology</p>
+              <span style={{fontSize: "20px", fontStyle: "italic", paddingTop: "5px"}}>&nbsp;Sept. 2026 – Present</span>
+              <img src={SC} class='projimg' alt="Diagram: recording devices emit Wi-Fi and Bluetooth signals to several ESP32 capture nodes, which feed a backend and dashboard"></img>
+            </div>
+            <div class='projectdesc'>
+              <p>• Lead a 5-person capstone team building a system that detects and locates nearby recording devices (Meta smart glasses, Ring, body, and hidden cameras) from passively captured Wi-Fi and Bluetooth signal metadata.</p>
+              <p>• Designing ESP32 capture nodes and a FastAPI backend for device fingerprinting, RSSI-based location estimates, and detecting whether a device is actively recording.</p>
+              <p>• Run the team's Agile process across four 2-week sprints with scoped user stories and PR review.</p>
+            </div>
+          </div>
+        </div>
       <div class='projbody'>
           <div class='projectcard'>
             <div class='projheader'>

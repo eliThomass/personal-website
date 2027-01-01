@@ -47,7 +47,9 @@ function Home() {
           {showCursor && <span className="hi">_</span>}
           </span>
           <p class='aboutme'>
-            &gt; I'm an aspiring SWE with an interest in Fullstack Development and Embedded Systems. My passion for Computer Science comes from building things. 
+            &gt; I'm a Computer Science student at Cal State Fullerton with a concentration in Cybersecurity and an interest in Fullstack Development, Agentic AI, and Embedded Systems. 
+            Most recently, I was a Software Engineering Intern on Ingram Micro's Agentic AI team, where I built full-stack tools and security guardrails for LLM systems. 
+            I'm also CompTIA Security+ certified, and I currently lead a capstone team sponsored by Raytheon Applied Signal Technology. My passion for Computer Science comes from building things. 
             There's nothing more satisfying than watching a concept evolve from lines of code in an editor to a fully functional application that solves a real problem. 
             In terms of Full-Stack Development, I'm particularly interested in the intersection of back-end performance and intuitive user experience (UX). 
             I treat software development as a craft, committed to writing clean, maintainable code and 
@@ -69,6 +71,8 @@ function Home() {
               <span>JavaScript</span>
               <span>TypeScript</span>
               <span>C/C++</span>
+              <span>SQL</span>
+              <span>Assembly</span>
               <span>HTML/CSS</span>
             </div>
           </Reveal>
@@ -77,7 +81,9 @@ function Home() {
             <div class='skillbox'>
               <span>React.js</span>
               <span>State Management</span>
-              <span>Response Design</span>
+              <span>Material UI</span>
+              <span>Vite</span>
+              <span>Responsive Design</span>
               <span>UI/UX</span>
             </div>
           </Reveal>
@@ -87,20 +93,34 @@ function Home() {
               <span>FastAPI</span>
               <span>Django</span>
               <span>RESTful APIs</span>
+              <span>SQLAlchemy</span>
+              <span>WebSockets</span>
               <span>JWT</span>
             </div>
           </Reveal>
           <Reveal className='skilldesc' delay={180}>
+            <p class='marginbot'>AI & Security</p>
+            <div class='skillbox'>
+              <span>Google ADK</span>
+              <span>NeMo Guardrails</span>
+              <span>Model Context Protocol</span>
+              <span>LLM Evals</span>
+              <span>RBAC</span>
+              <span>Security+</span>
+            </div>
+          </Reveal>
+          <Reveal className='skilldesc' delay={240}>
             <p class='marginbot'>Databases</p>
             <div class='skillbox'>
-              <span>SQL (General)</span>
               <span>PostgreSQL</span>
               <span>MySQL</span>
+              <span>Neo4j</span>
+              <span>Supabase</span>
               <span>ER Diagrams</span>
               <span>DB Modeling</span>
             </div>
           </Reveal>
-          <Reveal className='skilldesc' delay={240}>
+          <Reveal className='skilldesc' delay={300}>
             <p class='marginbot'>Embedded Systems</p>
             <div class='skillbox'>
               <span>Microcontrollers</span>
@@ -108,15 +128,20 @@ function Home() {
               <span>Circuitry</span>
             </div>
           </Reveal>
-          <Reveal className='skilldesc' delay={300}>
+          <Reveal className='skilldesc' delay={360}>
             <p class='marginbot'>Tools</p>
             <div class='skillbox'>
               <span>Git/GitHub</span>
               <span>Linux/Unix</span>
+              <span>Docker</span>
+              <span>Google Cloud</span>
+              <span>Datadog</span>
+              <span>Jira</span>
+              <span>pytest</span>
               <span>VS Code</span>
             </div>
           </Reveal>
-          <Reveal className='skilldesc' delay={360}>
+          <Reveal className='skilldesc' delay={420}>
             <p class='marginbot'>Methodology</p>
             <div class='skillbox'>
               <span>Agile/Scrum</span>
