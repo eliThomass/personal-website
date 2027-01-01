@@ -1,5 +1,4 @@
 import { useForm, ValidationError } from '@formspree/react';
-import { email } from '../data/content';
 
 function Contact() {
   const [state, handleSubmit] = useForm('mojjvyze');
@@ -11,8 +10,6 @@ function Contact() {
         <p role="status">Message sent successfully. I'll get back to you soon.</p>
       ) : (
         <form onSubmit={handleSubmit} className="contact-form">
-          <p className="send-to">To: <a href={`mailto:${email}`}>{email}</a></p>
-
           <label htmlFor="name">Your name</label>
           <input id="name" type="text" name="name" autoComplete="name" required />
           <ValidationError prefix="Name" field="name" errors={state.errors} />

@@ -10,7 +10,6 @@ import github from '../assets/github.svg';
 import instagram from '../assets/instagram.svg';
 
 export const greeting = "Hello! I'm Eli.";
-export const email = 'ecthomas05@gmail.com';
 
 export const bio = [
   "I'm a Computer Science student at Cal State Fullerton with a concentration in Cybersecurity and an interest in Fullstack Development, Agentic AI, and Embedded Systems. Most recently, I was a Software Engineering Intern on Ingram Micro's Agentic AI team, where I built full-stack tools and security guardrails for LLM systems. I'm also CompTIA Security+ certified, and I currently lead a capstone team sponsored by Raytheon Applied Signal Technology.",

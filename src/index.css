@@ -111,6 +111,4 @@ img, svg { display: block; max-width: 100%; }
 .site .cursor { color: var(--accent); animation: blink 1s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .site .cursor { animation: none; } }
-
-.site .send-to { margin-bottom: 8px; }
-.site .send-to a { color: var(--accent); font-weight: 600; }
+
