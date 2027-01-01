@@ -58,6 +58,7 @@ export const projects = [
     date: 'May 2026',
     stack: 'C++, Python, Pygame, Minimax AI',
     image: checkers,
+    imageSize: [2414, 1574],
     points: [
       'Developed a hybrid Checkers AI engine bridging an interactive Python/Pygame frontend with a highly optimized C++ backend via a Foreign Function Interface.',
       'Implemented the Minimax algorithm with Alpha-Beta pruning and move-ordering heuristics to efficiently mitigate exponential game-tree time complexity.',
@@ -69,6 +70,7 @@ export const projects = [
     date: 'Jan. 2026',
     stack: 'C++, ESP32, Django, MySQL, React',
     image: airQuality,
+    imageSize: [3384, 1496],
     points: [
       'Developed an end-to-end IoT system using an ESP32 and BME680 sensor to monitor VOCs, CO2 equivalents, temperature, and humidity in real-time.',
       'Built a Django backend with a MySQL database to ingest and store sensor data via authenticated HTTP POST requests at 15-minute intervals.',
@@ -80,6 +82,7 @@ export const projects = [
     date: 'Nov. 2025',
     stack: 'Python, React.js, FastAPI, PostgreSQL, Steam API',
     image: steam,
+    imageSize: [2348, 1394],
     points: [
       'Engineered a full-stack application utilizing the Steam Web API to track real-time user statistics, game libraries, and rare achievement data.',
       'Architected a relational database schema in PostgreSQL using Supabase to cache user data, significantly reducing API latency and optimizing performance for repeat queries.',
@@ -91,6 +94,7 @@ export const projects = [
     date: 'Nov. 2025',
     stack: 'C++',
     image: compiler,
+    imageSize: [1104, 568],
     points: [
       'Developed a multi-pass compiler for the Rat25F imperative language from formal specifications (CPSC 323).',
       "Implemented a lexical analyzer to parse source code into tokens and a recursive-descent parser to validate the program's structure against a formal BNF grammar.",
@@ -102,6 +106,7 @@ export const projects = [
     date: 'Nov. 2025',
     stack: 'React.js, JavaScript, HTML, CSS',
     image: visualizer,
+    imageSize: [1760, 1046],
     points: [
       'Developed an interactive frontend application allowing users to visualize pathfinding algorithms like Breadth-First Search (BFS) and Depth-First Search (DFS), as well as sorting algorithms including Bubble Sort and Insertion Sort.',
       'Implemented interactive maze editing features, enabling users to dynamically build obstacles and observe real-time algorithmic responses and pathfinding logic.',
@@ -113,6 +118,7 @@ export const projects = [
     date: 'Oct. 2025 – May 2026',
     stack: 'React.js, Vite, Vercel, CSS',
     image: formula,
+    imageSize: [1897, 903],
     points: [
       'Designed and engineered the official team website, migrating from static HTML to a scalable React.js SPA to improve maintainability and achieve a 95+ Lighthouse performance score.',
       'Implemented React Router and React Helmet for seamless navigation and SEO, while establishing a CI/CD pipeline via Vercel for automated, zero-downtime deployments.',
@@ -124,6 +130,7 @@ export const projects = [
     date: 'Sept. 2025',
     stack: 'Python, JavaScript, FastAPI, PostgreSQL, React.js, WebSockets',
     image: groupChat,
+    imageSize: [1280, 720],
     points: [
       'Built a full-stack messaging platform with JWT-secured authentication, group chats, invitations, and user management.',
       'Designed a PostgreSQL schema (accounts, chats, messages, invites) with SQLAlchemy ORM to ensure persistence, relational integrity, and data validation.',

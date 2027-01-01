@@ -28,7 +28,7 @@ img, svg { display: block; max-width: 100%; }
 
 .points { padding-left: 1.15em; }
 .points li + li { margin-top: 8px; }
-.media { width: 100%; object-fit: cover; object-position: top; }
+.media { width: 100%; height: auto; }
 .diagram { background: var(--diagram-bg); }
 .diagram-lines { fill: none; stroke: var(--diagram-line); stroke-width: 3; }
 .diagram-text { fill: var(--diagram-ink); text-anchor: middle; font: 700 24px var(--body); }
@@ -75,7 +75,7 @@ img, svg { display: block; max-width: 100%; }
 .site .page > h1 + :not(.board) { margin-top: 32px; }
 /* Copper bus: one trace per project, each peeling off to a pad beside its title. */
 .site .board { --gutter: 88px; --pitch: calc(var(--gutter) / 11); --peel-top: 0px; }
-.site .entry { position: relative; display: grid; grid-template-columns: 260px minmax(0, 1fr) 300px; gap: clamp(20px, 3vw, 40px); padding-block: 34px; padding-left: calc(var(--gutter) + 8px); }
+.site .entry { position: relative; display: grid; grid-template-columns: 272px minmax(0, 1fr) clamp(280px, 27vw, 360px); gap: clamp(20px, 3vw, 40px); padding-block: 34px; padding-left: calc(var(--gutter) + 8px); }
 .site .entry + .entry::after { content: ""; position: absolute; top: 0; left: calc(var(--gutter) + 8px); right: 0; border-top: 1px solid var(--rule); }
 .site .bus { position: absolute; inset: 0 auto 0 0; width: var(--gutter); }
 .site .bus i { position: absolute; top: 0; bottom: 0; left: calc((var(--n) + .5) * var(--pitch) - var(--trace) / 2); width: var(--trace); --trace: calc(var(--gutter) * .034); background: var(--copper); }
@@ -92,7 +92,7 @@ img, svg { display: block; max-width: 100%; }
 .site .entry dl { display: grid; grid-template-columns: 74px 1fr; gap: 6px 10px; font: .9rem/1.5 var(--mono); }
 .site .entry dt { color: #59636b; }
 .site .entry dd { margin: 0; }
-.site .media { aspect-ratio: 3 / 2; border: 3px solid #2b3238; }
+.site .media { border: 5px solid #2b3238; border-radius: 3px; }
 .site .diagram { aspect-ratio: 2; }
 .site .footer { border-top: 4px solid var(--ink); }
 

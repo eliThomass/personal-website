@@ -27,7 +27,8 @@ function SignalDiagram() {
 
 function ProjectMedia({ project }) {
   if (!project.image) return <SignalDiagram />;
-  return <img className="media" src={project.image} alt={`Screenshot of ${project.title}`} loading="lazy" />;
+  const [width, height] = project.imageSize;
+  return <img width={width} height={height} className="media" src={project.image} alt={`Screenshot of ${project.title}`} loading="lazy" />;
 }
 
 export default ProjectMedia;
