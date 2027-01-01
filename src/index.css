@@ -92,7 +92,7 @@ img, svg { display: block; max-width: 100%; }
 .site .entry dl { display: grid; grid-template-columns: 74px 1fr; gap: 6px 10px; font: .9rem/1.5 var(--mono); }
 .site .entry dt { color: #59636b; }
 .site .entry dd { margin: 0; }
-.site .media { aspect-ratio: 3 / 2; border: 1px solid var(--rule); }
+.site .media { aspect-ratio: 3 / 2; border: 3px solid #2b3238; }
 .site .diagram { aspect-ratio: 2; }
 .site .footer { border-top: 4px solid var(--ink); }
 
